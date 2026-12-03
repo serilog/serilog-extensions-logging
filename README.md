@@ -1,5 +1,10 @@
 # Serilog.Extensions.Logging&nbsp;[![Build status](https://github.com/serilog/serilog-extensions-logging/actions/workflows/publish.yml/badge.svg?branch=dev)](https://github.com/serilog/serilog-extensions-logging/actions)&nbsp;[![NuGet Version](http://img.shields.io/nuget/v/Serilog.Extensions.Logging.svg?style=flat)](https://www.nuget.org/packages/Serilog.Extensions.Logging/)
 
+> [!IMPORTANT]
+> _Serilog.Extensions.Logging_ development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Extensions.Logging/README.md)
+
 A Serilog provider for [Microsoft.Extensions.Logging](https://www.nuget.org/packages/Microsoft.Extensions.Logging).
 
 **Versioning:** This package tracks the versioning and target framework support of its
